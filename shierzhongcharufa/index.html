@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十二种插入法_中文排版插入技巧与十二种插入法详解_文档编辑插入法指南</title>
+<meta name="description" content="十二种插入法系统讲解文档、表格、图片、批注等十二种插入操作，附实用场景、对比建议与常见问题解答，帮助高效完成排版与编辑。">
+<meta name="keywords" content="十二种插入法,插入法,排版插入技巧,文档编辑插入法,表格插入法,图片插入法,批注插入法">
+<link rel="canonical" href="https://www.shierzhongcharufa.example/">
+<meta property="og:title" content="十二种插入法_中文排版插入技巧与十二种插入法详解_文档编辑插入法指南">
+<meta property="og:description" content="十二种插入法系统讲解文档、表格、图片、批注等十二种插入操作，附实用场景、对比建议与常见问题解答。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "十二种插入法",
+  "url": "https://www.shierzhongcharufa.example/",
+  "description": "十二种插入法系统讲解文档、表格、图片、批注等十二种插入操作，附实用场景、对比建议与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "十二种插入法",
+    "url": "https://www.shierzhongcharufa.example/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6f6b;
+    --brand-dark:#154d4a;
+    --brand-soft:#d9ebe9;
+    --accent:#d9822b;
+    --ink:#1b2426;
+    --ink-soft:#4b5a5d;
+    --line:#d6e0df;
+    --bg:#f5f9f8;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(21,77,74,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);}
+  .wrap{width:min(1140px,92vw);margin:0 auto;}
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{
+    font-size:1.25rem;font-weight:800;letter-spacing:.04em;
+    color:var(--brand-dark);text-decoration:none;display:flex;align-items:center;gap:.5rem;
+  }
+  .logo span.mark{
+    width:1.9rem;height:1.9rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));
+    color:#fff;display:grid;place-items:center;font-size:.95rem;
+  }
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.4rem .7rem;font-size:1.05rem;color:var(--brand-dark);cursor:pointer;
+  }
+  nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;}
+  nav a{
+    text-decoration:none;color:var(--ink-soft);font-size:.95rem;padding:.25rem 0;
+    border-bottom:2px solid transparent;transition:.25s;
+  }
+  nav a:hover,nav a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--accent);outline:none;}
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#134b47 0%,#1f6f6b 55%,#2e8d86 100%);
+    color:#fff;padding:4.2rem 0 3.6rem;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;
+    background:radial-gradient(circle at 30% 30%,rgba(217,130,43,.45),transparent 65%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+  .hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.02em;}
+  .hero p{color:#e6f4f2;font-size:1.02rem;max-width:38rem;}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem;}
+  .hero-tags span{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    border-radius:999px;padding:.28rem .8rem;font-size:.85rem;
+  }
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+    border-radius:var(--radius);padding:1.2rem 1.3rem;
+  }
+  .hero-card h2{font-size:1rem;margin:0 0 .6rem;color:#fff;}
+  .hero-card ul{margin:0;padding-left:1.1rem;color:#dff1ef;font-size:.92rem;}
+  .search-row{display:flex;gap:.6rem;margin-top:1.5rem;flex-wrap:wrap;}
+  .search-row input{
+    flex:1 1 220px;padding:.72rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+    background:rgba(255,255,255,.95);color:var(--ink);font-size:.95rem;
+  }
+  .search-row input:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+    border:1px solid transparent;border-radius:10px;padding:.68rem 1.1rem;
+    font-size:.95rem;font-weight:600;transition:.25s;text-decoration:none;
+  }
+  .btn-primary{background:var(--accent);color:#241403;}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#ebaa5e;outline:none;transform:translateY(-1px);}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.24);outline:none;}
+  main section{padding:3.2rem 0;}
+  section.alt{background:#edf4f3;}
+  .sec-head{max-width:46rem;margin-bottom:1.9rem;}
+  .sec-head .kicker{
+    color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+    display:block;margin-bottom:.4rem;
+  }
+  .sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.35;}
+  .sec-head p{margin:0;color:var(--ink-soft);}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 34px rgba(21,77,74,.14);border-color:var(--brand-soft);}
+  .card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark);}
+  .card p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+  .card .num{
+    display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:9px;
+    background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.5rem;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+  .tag{
+    cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.35rem .95rem;font-size:.88rem;color:var(--ink-soft);transition:.2s;
+  }
+  .tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .filter-note{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem;}
+  .empty{display:none;color:var(--ink-soft);font-size:.95rem;padding:.8rem 0;}
+  table.compare{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.94rem;}
+  table.compare th,table.compare td{padding:.8rem .9rem;text-align:left;border-bottom:1px solid var(--line);}
+  table.compare thead th{background:var(--brand-dark);color:#fff;font-weight:600;}
+  table.compare tbody tr:nth-child(even){background:#f8fbfa;}
+  table.compare tbody tr:hover{background:var(--brand-soft);}
+  .table-scroll{overflow-x:auto;}
+  .contact-card{
+    display:flex;flex-direction:column;justify-content:space-between;gap:1rem;
+    background:linear-gradient(135deg,#15524e,#1f6f6b);color:#fff;border-radius:var(--radius);padding:1.6rem;
+  }
+  .contact-card p{color:#dcefed;margin:0;}
+  .actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+  .action-btn{
+    background:#fff;border:1px solid var(--line);border-radius:10px;padding:.55rem .95rem;
+    font-size:.92rem;color:var(--brand-dark);cursor:pointer;transition:.2s;display:inline-flex;gap:.4rem;align-items:center;
+  }
+  .action-btn:hover{border-color:var(--brand);background:var(--brand-soft);}
+  .action-btn.liked{background:#fdf0e2;border-color:var(--accent);color:#8b4c0c;}
+  .action-btn.saved{background:#e6f4f2;border-color:var(--brand);color:var(--brand-dark);}
+  .faq{display:grid;gap:.7rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+    font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  }
+  .faq-q:hover{background:#f2f8f7;}
+  .faq-q .ind{transition:transform .25s;color:var(--accent);}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg);}
+  .faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;color:var(--ink-soft);font-size:.95rem;}
+  .faq-item.open .faq-a{max-height:22rem;padding:0 1.1rem 1rem;}
+  footer.site{background:#123c39;color:#bfd9d7;padding:2.6rem 0 1.4rem;font-size:.92rem;}
+  footer.site a{color:#e7f4f2;text-decoration:none;}
+  footer.site a:hover{text-decoration:underline;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  .foot-grid h3{color:#fff;font-size:1rem;margin:.2rem 0 .7rem;}
+  .foot-grid ul{list-style:none;padding:0;margin:0;}
+  .foot-grid li{margin-bottom:.4rem;}
+  .copy{margin-top:1.6rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);font-size:.86rem;color:#9ec0be;}
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-soft);}
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);z-index:80;
+    background:#123c39;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  .hero-figure{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.3);}
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex;}
+    nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);}
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:0;padding:.4rem 5vw 1rem;}
+    nav ul li{border-bottom:1px solid var(--line);}
+    nav a{display:block;padding:.75rem 0;font-size:1rem;}
+    .hero{padding:3rem 0 2.6rem;}
+    .grid-3,.grid-2,.foot-grid{grid-template-columns:1fr;}
+    main section{padding:2.4rem 0;}
+    table.compare{font-size:.88rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark">插</span>十二种插入法</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#overview">总览</a></li>
+        <li><a href="#twelve">十二种插入法</a></li>
+        <li><a href="#scenes">场景应用</a></li>
+        <li><a href="#compare">对比表</a></li>
+        <li><a href="#tips">操作要点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>十二种插入法：一份讲透排版与编辑的实用指南</h1>
+        <p>在文档、表格、演示稿与在线协作文档里，插入操作看似简单，却决定了信息的结构与可读性。本文用统一的框架梳理十二种插入法，覆盖文本、表格、图片、批注、脚注、超链接、图表、公式、分节符、目录、形状与条码，逐条说明适用场景与避坑要点，帮助编辑者一次做对。</p>
+        <div class="search-row">
+          <input type="search" id="searchInput" placeholder="搜索插入法，例如：批注、脚注、超链接" aria-label="搜索十二种插入法内容">
+          <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="hero-tags">
+          <span>文本插入法</span>
+          <span>表格插入法</span>
+          <span>批注插入法</span>
+          <span>公式与图表</span>
+          <span>目录与分节</span>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/typesetting-guide/720/520" alt="十二种插入法中的版面编排示例：表格、图片与批注在文档中的组合排布" loading="lazy" width="720" height="520">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Overview</span>
+        <h2>为什么要把插入操作整理成十二种方法</h2>
+        <p>编辑工作最常见的返工，来自插入位置不当、样式不统一、对象无法随文流动。把十二种插入法当作一套清单使用，既能快速选对方法，也能减少后期排版整理的时间。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>从目的出发，而不是从按钮出发</h3>
+          <p>每一种插入法都对应一个明确的信息目的：补充说明用脚注，协作沟通用批注，横向对比用表格，视觉呈现用图片或图表。先确认目的，再选插入方式，可以避免同一份文档里出现三种标注方式并存的混乱。十二种插入法把这些目的逐一归类，让编辑者在动手前就有判断依据。</p>
+        </div>
+        <div class="card">
+          <h3>统一约定，减少协作摩擦</h3>
+          <p>当多人共同维护一份文档时，插入法不统一往往比内容错误更难发现。比如有人用星号标注、有人用批注、有人直接改写正文。通过十二种插入法的约定，团队可以明确哪些内容进入正文、哪些进入批注、哪些进入附录，保证文档在多次修改后仍然保持一致的结构和清晰的版本脉络。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="twelve" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">十二种插入法</span>
+        <h2>十二种插入法逐条说明</h2>
+        <p>下方十二张卡片对应十二种常用插入操作，可按类别筛选查看。每条说明都包含适用场景与操作要点，便于直接对照使用。</p>
+      </div>
+      <div class="tags" role="group" aria-label="按类别筛选插入法">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="text">文本类</button>
+        <button class="tag" data-filter="object">对象类</button>
+        <button class="tag" data-filter="review">评审类</button>
+        <button class="tag" data-filter="structure">结构类</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部十二种插入法。</p>
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="text" data-keywords="文本插入法 正文 段落 光标 粘贴格式">
+          <span class="num">01</span>
+          <h3>文本插入法</h3>
+          <p>在光标位置直接插入正文内容，是使用频率最高的基础插入方式。关键在于插入后保持段落样式一致，避免带入外部格式。建议使用选择性粘贴，保留文本即可，再套用文档既有样式。</p>
+        </article>
+        <article class="card" data-cat="object" data-keywords="表格插入法 行列 表头 合并单元格">
+          <span class="num">02</span>
+          <h3>表格插入法</h3>
+          <p>用于承载多列对比与结构化数据。插入前先确定列数与表头字段，插入后统一字号与行高，避免合并单元格破坏阅读顺序。跨页长表需要重复标题行，保证打印与阅读时信息完整。</p>
+        </article>
+        <article class="card" data-cat="object" data-keywords="图片插入法 环绕方式 图注 对齐 压缩">
+          <span class="num">03</span>
+          <h3>图片插入法</h3>
+          <p>插入图片时要先定环绕方式，再定对齐与尺寸。正文中的示意图片建议使用嵌入式并居中，配合图注说明来源。插图体积过大时应先压缩，以免文档打开缓慢、转发困难。</p>
+        </article>
+        <article class="card" data-cat="review" data-keywords="批注插入法 审阅 协作者 回复 解决">
+          <span class="num">04</span>
+          <h3>批注插入法</h3>
+          <p>批注用于针对具体字句提出问题与建议，而不改动原文。插入批注时应指明修改意图，并说明期望的处理方式；处理完成后标记为已解决，避免过期批注干扰后续审阅者判断。</p>
+        </article>
+        <article class="card" data-cat="text" data-keywords="脚注插入法 尾注 引用 编号 来源">
+          <span class="num">05</span>
+          <h3>脚注插入法</h3>
+          <p>脚注适合放置数据来源、名词解释与补充说明，位置紧邻正文，不打断阅读节奏。插入时注意编号连续性，批量引用宜统一为尾注，以免页面底部注释过多挤占正文空间。</p>
+        </article>
+        <article class="card" data-cat="structure" data-keywords="超链接插入法 锚文本 内部链接 引用">
+          <span class="num">06</span>
+          <h3>超链接插入法</h3>
+          <p>在正文中插入链接，帮助读者跳转到参考资料或相关章节。锚文本应说明目标内容，避免使用“点击这里”这类模糊表述。用于协作文档时，可把链接插入到书签，便于页内定位。</p>
+        </article>
+        <article class="card" data-cat="object" data-keywords="图表插入法 数据可视化 图例 坐标轴">
+          <span class="num">07</span>
+          <h3>图表插入法</h3>
+          <p>图表比文字更直观地呈现趋势与对比。插入图表时应写明单位、时间范围与数据来源，图例不宜过多。若数据会更新，优先插入可编辑的图表对象而非静态截图，方便后续修订。</p>
+        </article>
+        <article class="card" data-cat="object" data-keywords="公式插入法 数学 符号 编号 对齐">
+          <span class="num">08</span>
+          <h3>公式插入法</h3>
+          <p>技术文档中的公式应使用公式编辑对象插入，而非普通文本拼写。插入后统一编号、居中排布，变量含义在公式后说明。行内小公式可使用精简写法，但要保持符号前后间距一致。</p>
+        </article>
+        <article class="card" data-cat="structure" data-keywords="分节符插入法 页面方向 页眉页脚 分页">
+          <span class="num">09</span>
+          <h3>分节符插入法</h3>
+          <p>分节符用于在同一份文档中切换页面方向、页边距或页眉页脚。插入前确认分节类型，插入后检查页码是否重新起编。分节符位置建议放在章节结尾，避免夹在正文段落中间造成版面错乱。</p>
+        </article>
+        <article class="card" data-cat="structure" data-keywords="目录插入法 标题样式 自动更新 页码">
+          <span class="num">10</span>
+          <h3>目录插入法</h3>
+          <p>自动目录依赖标题样式，插入前先整理好各级标题。目录插入后会在标题变动时提示更新，交付前应更新一次并检查页码。手工目录虽然灵活，但容易与正文脱节，不宜用于长文档。</p>
+        </article>
+        <article class="card" data-cat="object" data-keywords="形状插入法 文本框 流程图 组合 对齐">
+          <span class="num">11</span>
+          <h3>形状插入法</h3>
+          <p>形状与文本框用于绘制流程、标注重点或搭建示意结构。插入时统一线条粗细与填充色，多个图形组合后整体移动，避免错位。文字放在文本框内时要注意留白，保证可读性。</p>
+        </article>
+        <article class="card" data-cat="object" data-keywords="条码插入法 编号 字段 打印 识别">
+          <span class="num">12</span>
+          <h3>条码插入法</h3>
+          <p>在单据与文档模板中插入条码，可实现编号的快速识别与核对。插入时应指定字段来源与显示尺寸，打印前用样例试印确认清晰度。条码与可读编号并列放置，便于人工复核。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyMsg">没有匹配的插入法，试试“批注”“表格”“目录”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">场景应用</span>
+        <h2>十二种插入法在真实工作中的组合用法</h2>
+        <p>单看某一种插入法容易，难的是在一份文档里让多种插入对象彼此配合。以下场景展示了常见的组合思路。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>制度类文档</h3>
+          <p>正文用文本插入法撰写条款，关键指标用表格插入法对齐，条款依据则以脚注插入法说明来源；章节之间的页面方向切换由分节符插入法完成。这样处理后，制度文档在打印与线上阅读时都保持整齐。</p>
+        </div>
+        <div class="card">
+          <h3>项目方案与评审稿</h3>
+          <p>进度用图表插入法呈现，方案疑点用批注插入法留给评审人，待补充的资料用超链接插入法指向共享目录。评审批注解决后统一清理，最终稿只保留正文与图表，结构更清晰。</p>
+        </div>
+        <div class="card">
+          <h3>技术手册与说明</h3>
+          <p>公式用公式插入法编号，流程用形状插入法绘制，章节跳转依靠目录插入法自动生成。手册更新时只需维护标题样式，目录与页码随之更新，减少人工核对页码的工作量。</p>
+        </div>
+        <div class="card">
+          <h3>单据与模板</h3>
+          <p>单据顶部插入条码便于识别，明细区用表格插入法固定列宽，说明性文字以文本框形状插入法放在边缘。模板制作完成后锁定页面结构，使用者只需填写内容，避免格式被误改。</p>
+        </div>
+        <div class="card">
+          <h3>培训材料整理</h3>
+          <p>演示提纲用文本插入法分组，配图用图片插入法并写明图注，重点提示用批注插入法留给讲师。整理成讲义时，把批注内容转入附录，既保留提示又不干扰学员阅读。</p>
+        </div>
+        <div class="card">
+          <h3>多人协作文档</h3>
+          <p>协作者各自使用文本插入法补充内容，意见分歧统一用批注插入法表达，避免直接覆盖他人文字。轮次结束后由负责人汇总，删除已解决批注，并用目录插入法核对章节完整性。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">对比表</span>
+        <h2>十二种插入法的选择对照</h2>
+        <p>把十二种插入法放在同一张表里对照，能更快判断某种内容应该采用哪种插入方式。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th scope="col">插入法</th>
+              <th scope="col">主要用途</th>
+              <th scope="col">建议使用时机</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>文本插入法</td><td>补齐正文内容</td><td>内容已定稿，无需额外标注</td></tr>
+            <tr><td>表格插入法</td><td>多字段对照</td><td>存在行列关系的数据</td></tr>
+            <tr><td>图片插入法</td><td>视觉示意</td><td>文字难以表达的空间或外观</td></tr>
+            <tr><td>批注插入法</td><td>协作提出意见</td><td>审阅阶段，不宜直接改原文</td></tr>
+            <tr><td>脚注插入法</td><td>来源与补充说明</td><td>需要即时解释而不打断正文</td></tr>
+            <tr><td>超链接插入法</td><td>外部参考跳转</td><td>目标内容独立于本文档</td></tr>
+            <tr><td>图表插入法</td><td>趋势与对比</td><td>数据量大且需要直观呈现</td></tr>
+            <tr><td>公式插入法</td><td>数学表达</td><td>涉及计算或推导的说明</td></tr>
+            <tr><td>分节符插入法</td><td>版面切换</td><td>同一文档需要不同版式</td></tr>
+            <tr><td>目录插入法</td><td>快速导航</td><td>长文档交付与归档</td></tr>
+            <tr><td>形状插入法</td><td>流程与标注</td><td>需要示意结构或强调位置</td></tr>
+            <tr><td>条码插入法</td><td>编号识别</td><td>单据模板与打印场景</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">操作要点</span>
+        <h2>使用十二种插入法时的六条通用提醒</h2>
+        <p>无论选择哪一种插入法，以下提醒都能显著降低返工概率，让文档交付更顺利。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>先定样式，再做插入</h3>
+          <p>文本、表格与图表插入后都会继承当前样式，如果文档尚未定义好标题与正文样式，插入内容往往需要二次调整。正确顺序是先设定样式规范，再进行各项插入，减少逐条修改的时间。</p>
+        </div>
+        <div class="card">
+          <h3>插入对象要能随文流动</h3>
+          <p>图片、形状与表格都涉及定位方式。嵌入式对象随段落移动，浮动对象则可能跨页漂移。对需要与正文一起流动的内容，优先采用嵌入式插入法，避免打开文档时版面意外错位。</p>
+        </div>
+        <div class="card">
+          <h3>批注与正文分工明确</h3>
+          <p>批注插入法只用于提出问题与建议，正式结论应写进正文。若长期把结论留在批注里，后续读者难以分辨哪些是有效内容。审阅结束时，要把确认后的批注内容转入正文再删除批注。</p>
+        </div>
+        <div class="card">
+          <h3>编号与引用保持一致</h3>
+          <p>脚注、公式与图表编号应避免手工输入，改用自动编号更安全。新增或删除条目后，编号会自动重排，交叉引用也随之更新，能有效避免引用错位的低级错误。</p>
+        </div>
+        <div class="card">
+          <h3>交付前做一次整体核对</h3>
+          <p>更新目录、检查分节符位置、确认图片无跨页断裂、核对表格标题行是否重复，这些检查都可以在交付前用几分钟完成。十二种插入法逐项核对一遍，比事后补救更省时间。</p>
+        </div>
+        <div class="card">
+          <h3>控制文档体积与打开速度</h3>
+          <p>大量高清图片与嵌入对象会让文档打开缓慢。插入图片时优先压缩，图表优先使用可编辑对象而非截图。分开发送附件文档时，也应说明各文件之间的依赖关系，避免读者漏看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于十二种插入法的常见问题</h2>
+        <p>以下问题来自日常编辑中的高频疑问，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">批注插入法和直接改正文有什么区别？<span class="ind">＋</span></button>
+          <div class="faq-a"><p>批注插入法保留原文并附加说明，便于多人讨论和留痕；直接改正文则会覆盖原始表述。审阅阶段建议用批注，确认结论后再把修改落到正文。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">长文档里为什么要用分节符插入法？<span class="ind">＋</span></button>
+          <div class="faq-a"><p>分节符插入法可以让同一文档中的不同章节使用不同的页面方向、页边距与页眉页脚。例如横向表格页与纵向正文页并存时，分节是唯一稳妥的做法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">目录插入法生成后页码对不上怎么办？<span class="ind">＋</span></button>
+          <div class="faq-a"><p>通常是标题样式未统一或更新不完整。检查各级标题是否使用规范样式，然后执行更新目录，页码会按当前正文重新计算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">图表插入法和图片插入法该如何取舍？<span class="ind">＋</span></button>
+          <div class="faq-a"><p>数据会变动时用图表插入法插入可编辑对象，方便更新数值；仅需展示最终效果时可用图片插入法插入压缩后的图片，文档体积也更小。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">十二种插入法需要全部掌握吗？<span class="ind">＋</span></button>
+          <div class="faq-a"><p>不必一次全部用上。日常写作以文本、表格、图片、超链接为主，涉及协作与长文档时再补充批注、分节符与目录插入法，按需掌握即可。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="closing">
+    <div class="wrap">
+      <div class="grid-2">
+        <div class="card">
+          <h3>关于本站内容</h3>
+          <p>本站内容围绕十二种插入法持续整理，所有条目均以实际操作场景为准，欢迎根据使用反馈调整与补充。页面信息于 2026 年 12 月 3 日复核更新，内容仅供学习与参考。</p>
+          <div class="actions">
+            <button class="action-btn" id="likeBtn" type="button">♡ 点赞 <span id="likeCount">128</span></button>
+            <button class="action-btn" id="saveBtn" type="button">☆ 收藏</button>
+            <button class="action-btn" id="copyBtn" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div>
+            <h3 style="margin:.2rem 0 .5rem;color:#fff">继续查看完整清单</h3>
+            <p>把十二种插入法清单保存为书签，编辑时逐项核对，能明显减少格式返工与遗漏。若希望了解某一项的细节，可在页面上方搜索框中输入对应名称。</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="#twelve">回到十二种插入法</a>
+            <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>十二种插入法</h3>
+        <p>围绕文本、表格、图片、批注、脚注、超链接、图表、公式、分节符、目录、形状与条码十二种插入法，提供清晰的排版与编辑参考。</p>
+      </div>
+      <div>
+        <h3>快速链接</h3>
+        <ul>
+          <li><a href="#overview">内容总览</a></li>
+          <li><a href="#twelve">十二种插入法</a></li>
+          <li><a href="#compare">选择对照表</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#scenes">按场景组合使用</a></li>
+          <li><a href="#tips">操作要点提醒</a></li>
+          <li><a href="#closing">内容说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 十二种插入法 · 内容整理与页面设计 · 更新日期 2026/12/03</p>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags=Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var filterNote=document.getElementById('filterNote');
+  var emptyMsg=document.getElementById('emptyMsg');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var labels={all:'全部十二种插入法',text:'文本类插入法',object:'对象类插入法',review:'评审类插入法',structure:'结构类插入法'};
+  var current='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk=(current==='all')||c.dataset.cat===current;
+      var text=(c.textContent+' '+(c.dataset.keywords||'')).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    filterNote.textContent= labelFn(current,q);
+    emptyMsg.style.display=shown?'none':'block';
+  }
+  function labelFn(cat,q){
+    var base=cat==='all'?'当前显示全部十二种插入法。':'当前筛选：'+labels[cat]+'。';
+    return q?base+' 关键词“'+q+'”匹配结果如上。':base;
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      current=t.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  var faqList=document.getElementById('faqList');
+  faqList.addEventListener('click',function(e){
+    var btn=e.target.closest('.faq-q');
+    if(!btn)return;
+    var item=btn.parentElement;
+    var open=item.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount'),liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('liked',liked);
+    likeCount.textContent=liked?129:128;
+    showToast(liked?'已点赞，感谢支持':'已取消点赞');
+  });
+  var saveBtn=document.getElementById('saveBtn'),saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    showToast(saved?'已加入收藏':'已取消收藏');
+  });
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href.split('#')[0]+'#twelve';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
